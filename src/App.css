@@ -1,0 +1,4 @@
+/* App.css — minimal global overrides (design system lives in index.css) */
+#root {
+  min-height: 100vh;
+}
